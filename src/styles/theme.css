@@ -1,0 +1,54 @@
+/* ─────────────────────────────────────────────────────────────
+   THEME — v2 "Lavender" wedding
+   Ivory paper, lavender blooms, deep plum lettering, a rich purple
+   accent and champagne-gold details.
+   ───────────────────────────────────────────────────────────── */
+:root {
+  color-scheme: light;
+
+  /* Type */
+  --font-body: 'Montserrat', system-ui, sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-names: 'Great Vibes', 'Cormorant Garamond', cursive;
+
+  /* Page */
+  --bg: #f6f1fa;
+  --bg-deep: #ece2f5;
+  --wash-1: rgba(185, 160, 225, 0.42);
+  --wash-2: rgba(222, 200, 240, 0.55);
+  --wash-3: rgba(240, 225, 246, 0.8);
+
+  /* Paper & ink */
+  --paper: #fffdfb;
+  --card: rgba(255, 253, 251, 0.95);   /* cards: 95% ivory over the lavender */
+  --paper-2: #fbf7fc;
+  --ink: #2f2342;
+  --muted: #564a6b;
+  --line: #e4d9ee;
+
+  /* Purple palette */
+  --primary: #6a4a9c;
+  --primary-deep: #46306e;
+  --primary-soft: #f1eaf8;
+  --primary-tint: #e6dbf3;
+  --on-primary: #fffdfb;
+  --gold: #b99a5b;
+  --gold-soft: #d9c49a;
+  --gold-text: #7d5f24;                  /* gold for text: readable on ivory */
+
+  /* Lavender florals */
+  --bud-1: #4f3480;
+  --bud-2: #6547a0;
+  --bud-3: #8165b9;
+  --bud-4: #a089cf;
+  --bud-5: #c3b1e4;
+  --stem: #7c8f6c;
+  --leaf: #93a68a;
+  --ribbon: #7b5aab;
+  --ribbon-deep: #573a86;
+
+  /* Shape */
+  --radius: 22px;
+  --radius-sm: 14px;
+  --shadow: 0 1px 2px rgba(70, 48, 110, 0.06), 0 18px 40px -22px rgba(70, 48, 110, 0.35);
+}

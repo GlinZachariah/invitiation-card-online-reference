@@ -1,0 +1,25 @@
+<!doctype html>
+<!--
+  Netlify Forms registration (not a page guests see).
+  Netlify scans this file at deploy time so it knows the "rsvp" form and its
+  fields. The real form is the React one in src/components/RsvpForm.jsx — keep
+  the field names here in sync with src/lib/rsvp.js.
+-->
+<html lang="en">
+  <head><meta charset="UTF-8" /><meta name="robots" content="noindex, nofollow" /><title>RSVP form</title></head>
+  <body>
+    <form name="rsvp" method="POST" data-netlify="true" netlify-honeypot="website" hidden>
+      <input type="hidden" name="form-name" value="rsvp" />
+      <input type="hidden" name="subject" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="attending" />
+      <input name="guests" />
+      <input name="events" />
+      <input name="dietary" />
+      <textarea name="message"></textarea>
+      <input name="update" />
+      <input name="website" />
+    </form>
+  </body>
+</html>

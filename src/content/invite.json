@@ -1,0 +1,215 @@
+{
+  "$help": "All wording and details for the invitation live in this file. Text can use placeholders: {couple.groom.first} inserts a value from this file; {date:long:mainDate}, {date:short:rsvp.deadline} and {time:mainDate} format a date. Everything below is MOCK data — replace it with your own.",
+  "locale": "en-GB",
+  "timeZone": "Europe/London",
+  "mainDate": "2027-06-12T14:00:00+01:00",
+  "page": {
+    "title": "{couple.groom.first} & {couple.bride.first} · You're Invited",
+    "description": "Wedding celebration details and RSVP for {couple.groom.first} & {couple.bride.first}."
+  },
+  "couple": {
+    "groom": {
+      "first": "Noah",
+      "full": "Noah James Carter",
+      "parents": "Mr. Daniel Carter & Mrs. Grace Carter",
+      "home": [
+        "12 Example Lane",
+        "Sampletown",
+        "United Kingdom"
+      ]
+    },
+    "bride": {
+      "first": "Olivia",
+      "full": "Olivia Rose Bennett",
+      "parents": "Mr. Thomas Bennett & Mrs. Emily Bennett",
+      "home": [
+        "34 Placeholder Road",
+        "Mockford",
+        "United Kingdom"
+      ]
+    }
+  },
+  "hero": {
+    "verse": {
+      "text": "God is love, and whoever abides in love abides in God, and God abides in him.",
+      "reference": "1 John 4:16"
+    },
+    "eyebrow": "Together with their families",
+    "names": [
+      "{couple.groom.first}",
+      "{couple.bride.first}"
+    ],
+    "tagline": "are getting married",
+    "date": "{date:long:mainDate}",
+    "place": "{venue.places.0.name}",
+    "button": "Open the invitation"
+  },
+  "nav": {
+    "label": "Invitation sections",
+    "unfoldAll": "Unfold all",
+    "foldAll": "Fold all",
+    "skipToRsvp": "Skip to RSVP"
+  },
+  "sections": [
+    {
+      "id": "invited",
+      "title": "You’re Invited",
+      "subtitle": "A note from our families",
+      "open": true
+    },
+    {
+      "id": "dates",
+      "title": "Wedding Dates",
+      "subtitle": "{date:short:mainDate}"
+    },
+    {
+      "id": "venue",
+      "title": "Venue & Details",
+      "subtitle": "Church, reception & directions"
+    },
+    {
+      "id": "rsvp",
+      "title": "RSVP",
+      "subtitle": "Kindly reply by {date:short:rsvp.deadline}"
+    }
+  ],
+  "invitation": {
+    "$help": "Formal order: the groom's parents and home, 'son', weds, the bride, 'daughter of' her parents and home. Home addresses live in couple.groom.home / couple.bride.home (one line each).",
+    "groomFamily": {
+      "parents": "{couple.groom.parents}",
+      "request": "request the honour of your presence at the marriage of their son"
+    },
+    "weds": "with",
+    "brideFamily": {
+      "relation": "daughter of",
+      "parents": "{couple.bride.parents}"
+    },
+    "when": "on {date:long:mainDate}",
+    "where": "at {time:mainDate} · {venue.places.0.name}",
+    "closing": "Your presence would be the greatest gift as we begin our life together.",
+    "signOff": "With love, the Carter & Bennett families"
+  },
+  "dates": {
+    "countdown": {
+      "days": "days",
+      "hours": "hours",
+      "minutes": "minutes",
+      "done": "Today is the day!"
+    },
+    "addToCalendar": "Add to calendar",
+    "googleCalendar": "Google Calendar"
+  },
+  "events": [
+    {
+      "id": "wedding",
+      "name": "Wedding Ceremony",
+      "start": "2027-06-12T14:00:00+01:00",
+      "end": "2027-06-12T15:00:00+01:00",
+      "place": "St. Example's Church, Sampletown",
+      "note": "Church wedding ceremony.",
+      "calendar": {
+        "title": "{couple.groom.first} & {couple.bride.first} · Wedding Ceremony",
+        "description": "Please join us in the holy ceremony.",
+        "location": "{venue.places.0.name}, {venue.places.0.address}"
+      }
+    },
+    {
+      "id": "reception",
+      "name": "Wedding Reception",
+      "start": "2027-06-12T16:00:00+01:00",
+      "end": "2027-06-12T20:00:00+01:00",
+      "place": "The Oak Barn, Mockford",
+      "note": "Dinner, toasts and dancing.",
+      "calendar": {
+        "title": "{couple.groom.first} & {couple.bride.first} · Reception",
+        "description": "Dinner, toasts and dancing.",
+        "location": "{venue.places.1.name}, {venue.places.1.address}"
+      }
+    }
+  ],
+  "venue": {
+    "$help": "One entry per location, in order. 'event' links to an id in events (shows its name & time). map: set lat/lng for an exact pin, or url for your own link; otherwise name + address are searched. The QR code uses map.qr if set, else the pin or a name + address search (a short link scans more easily). amenities: any of parking, ac, dining, accessible.",
+    "places": [
+      {
+        "event": "wedding",
+        "name": "St. Example's Church, Sampletown",
+        "address": "1 Church Street, Sampletown, AB1 2CD, United Kingdom",
+        "description": "",
+        "map": {
+          "lat": null,
+          "lng": null,
+          "url": "",
+          "qr": ""
+        },
+        "amenities": [
+          "parking"
+        ]
+      },
+      {
+        "event": "reception",
+        "name": "The Oak Barn, Mockford",
+        "address": "5 Meadow Way, Mockford, AB3 4EF, United Kingdom",
+        "description": "Dinner reception after the ceremony.",
+        "map": {
+          "lat": null,
+          "lng": null,
+          "url": "",
+          "qr": ""
+        },
+        "amenities": [
+          "parking",
+          "dining"
+        ]
+      }
+    ],
+    "mapButton": "Open in Maps",
+    "qrLabel": "Scan for directions",
+    "amenityLabels": {
+      "parking": "Parking available",
+      "ac": "Air-conditioned",
+      "dining": "Dining hall",
+      "accessible": "Step-free access"
+    },
+    "details": []
+  },
+  "rsvp": {
+    "deadline": "2027-05-01T23:59:00+01:00",
+    "partyMax": 4,
+    "intro": "Kindly reply by {date:long:rsvp.deadline}.",
+    "previous": "We already have a reply from {name} on this device — sending again will update it.",
+    "notOpen": "RSVPs open soon — the guest list isn’t connected yet.",
+    "closed": "Our RSVP list closed on {date:long:rsvp.deadline}. Please contact us directly if your plans have changed.",
+    "labels": {
+      "name": "Full name",
+      "email": "Email",
+      "attending": "Will you join us?",
+      "yes": "Joyfully accepts",
+      "no": "Regretfully declines",
+      "party": "Number in your party (including you)",
+      "events": "Which celebrations will you attend?",
+      "dietary": "Dietary requirements",
+      "dietaryPlaceholder": "Vegetarian, allergies…",
+      "message": "A note for the couple",
+      "optional": "(optional)",
+      "submit": "Send my reply",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "name": "Please tell us your name.",
+      "email": "Please enter a valid email address.",
+      "attending": "Please let us know if you can make it.",
+      "party": "Party size must be between 1 and {rsvp.partyMax}.",
+      "events": "Choose at least one celebration."
+    },
+    "thanks": {
+      "title": "Thank you!",
+      "yes": "Your reply is safely with us. We can’t wait to celebrate together.",
+      "no": "We will miss you dearly, and we’re grateful you let us know.",
+      "update": "Update my reply"
+    }
+  },
+  "footer": {
+    "names": "{couple.groom.first} & {couple.bride.first}",
+    "date": "{date:short:mainDate}"
+  }
+}
